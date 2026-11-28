@@ -1,0 +1,63 @@
+/* Website health card (ws-hero.js). Three columns that start on the same line and share one caption style.
+   Colour is used once: the two drafts. Everything else is ink, soft grey and white. */
+.ws-summary-pair[data-wh]{display:block!important;grid-template-columns:none!important;gap:0!important}
+.wh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);background:#fff;border:1px solid #e8ebe7;border-radius:16px;overflow:hidden}
+.wh-col{padding:22px 24px 24px;min-width:0;display:flex;flex-direction:column}
+.wh-col+.wh-col{border-left:1px solid #f0f2ef}
+.wh-cap{display:flex;justify-content:space-between;align-items:center;gap:10px;height:20px;margin-bottom:18px;font-size:12.5px;font-weight:500;color:#8a918c}
+.wh-quiet{border:0;background:none;padding:0;font:inherit;color:#193e32;cursor:pointer}
+.wh-quiet:hover{text-decoration:underline;text-underline-offset:3px}
+.wh-count{font-variant-numeric:tabular-nums}
+/* health */
+.wh-dial{position:relative;width:136px;align-self:flex-start}
+.wh-gauge{display:block;width:136px;height:76px}
+.wh-g-bg,.wh-g-fg{fill:none;stroke-width:8;stroke-linecap:round}
+.wh-g-bg{stroke:#eff2ef}
+.wh-g-fg{stroke:#193e32;transition:stroke-dashoffset .7s cubic-bezier(.2,.8,.2,1)}
+.wh-num{position:absolute;left:0;right:0;bottom:0;text-align:center;line-height:1}
+.wh-num strong{font-size:32px;font-weight:600;letter-spacing:-.045em;color:#141a16}
+.wh-num span{font-size:12px;color:#a3aaa5;margin-left:2px}
+.wh-facts{display:flex;gap:22px;margin:18px 0 0}
+.wh-facts>div{display:flex;align-items:baseline;gap:5px}
+.wh-facts dd{margin:0;font-size:15px;font-weight:600;color:#141a16;font-variant-numeric:tabular-nums}
+.wh-facts dt{font-size:12.5px;color:#8a918c}
+.wh-facts dd button{border:0;background:none;padding:0;font:inherit;color:#193e32;cursor:pointer;text-decoration:underline;text-decoration-color:#c5d1c9;text-underline-offset:3px}
+/* pages */
+.wh-map{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:4px;max-width:340px}
+.wh-p{display:block;aspect-ratio:1;border-radius:3px;background:#e3eae5}
+.wh-p.draft{background:#e07a52}
+.wh-p.off{background:transparent;box-shadow:inset 0 0 0 1px #cfd6d1}
+.wh-map .wh-p{transition:transform .15s ease,background .15s ease}
+.wh-map .wh-p:hover{transform:scale(1.25)}
+.wh-map .wh-p.read:hover{background:#c9d6cd}
+.wh-legend{display:flex;gap:16px;margin:16px 0 0;font-size:12.5px;color:#8a918c}
+.wh-legend span{display:inline-flex;align-items:center;gap:7px}
+.wh-legend .wh-p{width:9px;height:9px;border-radius:2px}
+/* next step */
+.wh-next h3{margin:0;font-size:17px;font-weight:600;letter-spacing:-.02em;line-height:1.3;color:#141a16}
+.wh-next p{margin:6px 0 0;font-size:13px;line-height:1.55;color:#6b726d;max-width:300px}
+.wh-btn{align-self:flex-start;margin-top:auto;min-height:36px;padding:8px 15px;border-radius:999px;border:0;background:#141a16;color:#fff;font:inherit;font-size:13px;font-weight:500;cursor:pointer;transition:background .15s ease,transform .15s ease}
+.wh-next .wh-btn{margin-top:18px}
+.wh-btn:after{content:"→";margin-left:8px;display:inline-block;transition:transform .15s ease}
+.wh-btn:hover{background:#2a322d}
+.wh-btn:hover:after{transform:translateX(2px)}
+/* tablet: health and pages side by side, next step as one row underneath */
+@media(max-width:1100px){
+ .wh{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+ .wh-next{grid-column:1/-1;border-left:0!important;border-top:1px solid #f0f2ef;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"cap btn" "title btn" "text btn";column-gap:20px;padding-top:18px;padding-bottom:18px}
+ .wh-next .wh-cap{grid-area:cap;margin-bottom:6px}
+ .wh-next h3{grid-area:title}
+ .wh-next p{grid-area:text;max-width:none}
+ .wh-next .wh-btn{grid-area:btn;align-self:center;margin:0}
+}
+/* phone: one column */
+@media(max-width:640px){
+ .wh{grid-template-columns:1fr}
+ .wh-col{padding:18px 18px 20px}
+ .wh-col+.wh-col{border-left:0;border-top:1px solid #f0f2ef}
+ .wh-cap{margin-bottom:14px}
+ .wh-map{max-width:none}
+ .wh-next{display:flex;flex-direction:column}
+ .wh-next .wh-btn{align-self:stretch;margin-top:16px;text-align:center}
+}
+.wh-p{background:#d9e3dc}.wh-p.off{box-shadow:inset 0 0 0 1.2px #c3ccc6}

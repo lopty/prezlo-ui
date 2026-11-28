@@ -1,0 +1,6 @@
+Temporary public Prezlo UI preview
+https://geneva-promoted-watching-mainstream.trycloudflare.com/
+
+Started 26 November 2026 with explicit approval to include the existing customer names, roles, quotes and photos. UI-only prototype; no live accounts or backend data.
+
+Verified public responses: landing, reviews script and review photo HTTP 200. Server source and QA files HTTP 403. Keep the computer awake and online; the link stops when the tunnel process stops.

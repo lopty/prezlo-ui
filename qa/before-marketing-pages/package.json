@@ -1,0 +1,11 @@
+{
+  "name": "prezlo-ui-concept",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node serve.mjs",
+    "check": "node --check app.js && node --check experience.js && node --check features.js && node --check platforms.js && node --check landing.js && node --check motion.js && node --check serve.mjs && node --check customer-reviews.js && node --check phone-preview.mjs",
+    "dev:phone": "node phone-preview.mjs"
+  }
+}

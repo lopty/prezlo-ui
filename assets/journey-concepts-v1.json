@@ -1,0 +1,48 @@
+{
+  "generationMode": "Built-in image_gen",
+  "assets": [
+    {
+      "name": "understand",
+      "source": "C:\\Users\\Lopty\\.codex\\generated_images\\01a1c44f-8a06-79a0-8fd4-570ed8870fc5\\exec-43f3f98d-63da-4f73-8a85-bb1d6e9c1db7.png"
+    },
+    {
+      "name": "prove",
+      "source": "C:\\Users\\Lopty\\.codex\\generated_images\\01a1c44f-8a06-79a0-8fd4-570ed8870fc5\\exec-78dbaf00-94b0-4eb0-a90a-f425a263305c.png"
+    },
+    {
+      "name": "improve",
+      "source": "C:\\Users\\Lopty\\.codex\\generated_images\\01a1c44f-8a06-79a0-8fd4-570ed8870fc5\\exec-b49c3127-f144-48b5-b86c-61183b0ace59.png"
+    },
+    {
+      "name": "publish",
+      "source": "C:\\Users\\Lopty\\.codex\\generated_images\\01a1c44f-8a06-79a0-8fd4-570ed8870fc5\\exec-dede46c5-efda-4c86-ac50-ca27470597f9.png"
+    },
+    {
+      "name": "learn",
+      "source": "C:\\Users\\Lopty\\.codex\\generated_images\\01a1c44f-8a06-79a0-8fd4-570ed8870fc5\\exec-8ca5b2fb-8a2c-4159-9296-b294d4015391.png"
+    }
+  ],
+  "prompts": [
+    {
+      "name": "understand",
+      "prompt": "Create one premium landscape 3:2 concept image for Prezlo's dashboard journey hero. Art direction: high-end Hostinger-like product campaign photography and art-directed website mockups, exceptionally clean, vivid but balanced, large confident shapes, ONE focal composition and generous breathing room. Prezlo palette coral orange, plum, soft lilac and warm white, a different dominant color per scene. Photoreal material and real editorial human photography where requested, crisp meticulous product design. No sparkle icons, no generic 3D plastic widgets, no office people, no checkmark chips, no skeleton grey text lines, no dashboards packed with data, no paragraph text. Image only, no surrounding dashboard, no labels outside composition. Dominant lilac with one sharp lime accent. A beautifully art-directed floating brand website with a close-up editorial portrait of a stylish woman with short dark hair against a plum studio background. The website has bold graphic typography 'YOUR NEXT CHAPTER' and a small coral rounded button. Behind it only ONE blurred abstract coral brand poster at an angle. Beautiful simple composition with clear hierarchy, like a real creative studio website campaign."
+    },
+    {
+      "name": "prove",
+      "prompt": "Generate one landscape 3:2 premium campaign image for Prezlo. Match the successful concept: a large beautifully designed floating website panel with a REAL-LOOKING EDITORIAL PERSON PORTRAIT, bold restrained typography, colorful graphic art direction, on a seamless softly lit colored studio background. Clean Hostinger-quality campaign, stylish, sharp, confident and simple, no tiny widgets, no scattered chips, no sparkle, no office, no generic 3D icons, NO object-only image. The person is the hero, within a website composition. One large foreground panel with slim translucent browser edge; behind it only one softly blurred color poster. Premium photoreal skin and textiles, believable anatomy, professional photographic lighting, generous breathing room. Color story deep teal, pale mint, warm ivory and small coral accent. Portrait of a confident Black woman in a sculptural ivory shirt, shoulder-up, natural softly smiling expression, beautiful dark skin. Website large headline on left 'LET THE WORK SPEAK'. Person on right. A single understated small coral line underneath type. Overall backdrop soft mint. One blurred coral poster behind. Different composition and person from a short-haired woman in a plum top."
+    },
+    {
+      "name": "improve",
+      "prompt": "Generate one landscape 3:2 premium campaign image for Prezlo. Match the successful concept: a large beautifully designed floating website panel with a REAL-LOOKING EDITORIAL PERSON PORTRAIT, bold restrained typography, colorful graphic art direction, on a seamless softly lit colored studio background. Clean Hostinger-quality campaign, stylish, sharp, confident and simple, no tiny widgets, no scattered chips, no sparkle, no office, no generic 3D icons, NO object-only image. The person is the hero, within a website composition. One large foreground panel with slim translucent browser edge; behind it only one softly blurred color poster. Premium photoreal skin and textiles, believable anatomy, professional photographic lighting, generous breathing room. Color story sky blue, coral, warm white. Editorial portrait of an East Asian man in a cobalt blue overshirt, looking to the side with a relaxed smile, waist up, positioned right in the website. Left website panel has big bold plum headline 'MAKE IT CLEAR'. A large simple coral curved graphic stripe flows behind person against clean sky blue. Background pale blue with one softly blurred lilac poster. Product website beautifully designed, no grey placeholder UI."
+    },
+    {
+      "name": "publish",
+      "prompt": "Generate one landscape 3:2 premium campaign image for Prezlo. Match the successful concept: a large beautifully designed floating website panel with a REAL-LOOKING EDITORIAL PERSON PORTRAIT, bold restrained typography, colorful graphic art direction, on a seamless softly lit colored studio background. Clean Hostinger-quality campaign, stylish, sharp, confident and simple, no tiny widgets, no scattered chips, no sparkle, no office, no generic 3D icons, NO object-only image. The person is the hero, within a website composition. One large foreground panel with slim translucent browser edge; behind it only one softly blurred color poster. Premium photoreal skin and textiles, believable anatomy, professional photographic lighting, generous breathing room. Color story peach, coral-red, warm ivory and plum. Photoreal editorial portrait of a South Asian woman with long wavy dark hair wearing a terracotta jacket, laughing naturally, on the right of a polished website cover. On left large confident plum type 'IDEAS WORTH SHARING'. One clean curved peach-white graphic motif. One blurred plum poster behind the foreground website. Background pale peach, beautifully simple and cheerful."
+    },
+    {
+      "name": "learn",
+      "prompt": "Generate one landscape 3:2 premium campaign image for Prezlo. Match the successful concept: a large beautifully designed floating website panel with a REAL-LOOKING EDITORIAL PERSON PORTRAIT, bold restrained typography, colorful graphic art direction, on a seamless softly lit colored studio background. Clean Hostinger-quality campaign, stylish, sharp, confident and simple, no tiny widgets, no scattered chips, no sparkle, no office, no generic 3D icons, NO object-only image. The person is the hero, within a website composition. One large foreground panel with slim translucent browser edge; behind it only one softly blurred color poster. Premium photoreal skin and textiles, believable anatomy, professional photographic lighting, generous breathing room. Color story soft lilac, rich plum, coral. Photoreal portrait of a stylish man with curly hair, medium olive skin, dark plum crewneck, looking upward thoughtfully with a subtle smile, on right of floating website panel. On left large beautiful plum typography 'SEE WHAT CHANGES'. One simple coral rising curve across lower edge, not a chart grid, no numbers. Behind panel one blurred ivory poster against lilac studio backdrop. Very clean graphic composition, photograph is hero."
+    }
+  ],
+  "finalEditPrompt": "Remove the Prezlo brand name, all logos, navigation labels and top-right buttons. Fill with existing panel background. Preserve portrait, main headline, colors and composition. No replacement name or logo."
+}

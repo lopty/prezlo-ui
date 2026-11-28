@@ -1,0 +1,11 @@
+{
+  "name": "prezlo-ui-concept",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node serve.mjs",
+    "check": "node --check source-icons.js && node --check hero-ai.js && node --check pages-compact.js && node --check book-widget.js && node --check landing-plus.js && node --check site-plus.js && node --check mobile-modals.js && node --check score-hero.js && node --check app.js && node --check experience.js && node --check features.js && node --check kit.js && node --check screens-setup.js && node --check screens-analyze.js && node --check screens-optimize.js && node --check screens-command.js && node --check charts.js && node --check prezlo-real.js && node --check real-setup.js && node --check real-setup2.js && node --check real-analyze.js && node --check real-optimize.js && node --check real-command.js && node --check polish.js && node --check platforms.js && node --check landing.js && node --check motion.js && node --check serve.mjs && node --check customer-reviews.js && node --check phone-preview.mjs && node --check marketing-data.js && node --check marketing-pages.js && node --check editorial-pages.js && node --check clarity.js && node --check focus-pass.js && node --check compact-workspace.js && node --check cozy-workspace.js && node --check responsive-pass.js && node --check dialogs.js && node --check shell-plus.js && node --check auth-flow.js && node --check dialogs-analyze.js && node --check dialogs-optimize.js && node --check devy-billing.js && node --check public-pages.js && node --check integrate.js && node --check brand-icons.js && node --check bootstrap.js && node --check website-workspace.js && node --check icon-gallery.js && node --check compact-page-tools.js && node --check visual-workspace.js && node --check alignment-pass.js",
+    "dev:phone": "node phone-preview.mjs"
+  }
+}

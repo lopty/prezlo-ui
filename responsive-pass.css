@@ -1,0 +1,188 @@
+/* Responsive pass (2026-11-27). Loaded after every other layer (see responsive-pass.js) so these phone and tablet fixes always apply.
+   Rules: rows never squeeze their text beside their actions; nothing overlaps; long text never sits in a narrow column. */
+
+/* list rows: on narrow screens the text takes the full width and the actions go underneath */
+@media(max-width:600px){
+ .p-shell .s2-list .s2-r{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+ .p-shell .s2-list .s2-r>.s2-main{flex:1 1 100%;order:1;min-width:0}
+ .p-shell .s2-list .s2-r>.s2-m{order:0}
+ .p-shell .s2-list .s2-r>*:not(.s2-main):not(.s2-end):not(.s2-m){order:2}
+ .p-shell .s2-list .s2-r>.s2-end{order:3;flex:1 1 100%;justify-content:flex-start;justify-self:auto;margin-top:6px;white-space:normal}
+}
+/* phone record cards built from tables: the kind sits above the title */
+.f-record .f-record-kind{display:block;grid-column:1/-1;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#7a817c;margin-bottom:2px}
+
+/* two-column rows (Optimize lists, Command Centre settings, brand rules, switch rows) become one column with actions below */
+@media(max-width:600px){
+ .p-shell .ro-row{grid-template-columns:minmax(0,1fr)!important;gap:8px}
+ .p-shell .ro-row .ro-acts{justify-content:flex-start}
+ .p-shell .ro-row>*{grid-column:auto!important;grid-row:auto!important;min-width:0}
+ .p-shell .rc-row{flex-wrap:wrap}
+ .p-shell .rc-row>*{min-width:0}
+ .p-shell .rc-row>*:first-child{flex:1 1 220px}
+ .p-shell .rs-rule{flex-wrap:wrap}
+ .p-shell .rs-rule>span{flex:1 1 200px;min-width:0}
+ .p-shell .s2-swrow{flex-wrap:wrap}
+ .p-shell .s2-swrow>div{flex:1 1 180px;min-width:0}
+}
+@media(max-width:600px){
+ .p-shell .rc-row,.p-shell .rc-list li{flex-wrap:wrap!important}
+ .p-shell .rc-row>*:first-child,.p-shell .rc-list li>*:first-child{flex:1 1 200px!important;min-width:0!important}
+ .p-shell .rc-list li>.rc-actions{flex:1 1 100%!important}
+}
+/* dropdowns never cut their own text: on phones a control bar's selects each take a full row */
+@media(max-width:480px){
+ .p-shell .h-visitor-controls{flex-wrap:wrap}
+ .p-shell .h-visitor-controls>label{flex:1 1 100%;min-width:0}
+ .p-shell .h-visitor-controls select{width:100%}
+}
+.p-shell select{text-overflow:ellipsis;max-width:100%}
+@media(max-width:600px){
+ .p-shell .s2-t>strong{display:block}
+ .p-shell .s2-t>.k-pill{margin-top:6px}
+ .p-shell select{min-width:min(100%,168px)}
+}
+/* choice rows (title, explanation, action) stack below desktop width so the explanation is never a thin column */
+@media(max-width:900px){
+ .p-shell .ro-row.f-choice{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:6px}
+ .p-shell .ro-row.f-choice>*{min-width:0;justify-self:start}
+}
+.p-shell select{min-width:min(100%,168px)}
+
+/* Consistency. One icon language: a round tick. Filled forest = done; soft tint = guidance or a point to note. Never crossed-out text. */
+.p-shell .k-check-box{border-radius:50%}
+.p-shell .k-check li.k-done strong{text-decoration:none;color:var(--t-ink,#17201b)}
+.p-shell .k-check li.k-done .k-check-box{background:#193e32;border-color:#193e32;color:#fff}
+.p-shell .p-fold .k-check li .k-check-box,.p-shell .k-check.k-guide li .k-check-box{background:#e9f1eb;border-color:#e9f1eb;color:#193e32}
+.p-shell .p-fold .k-check li strong{color:var(--t-ink,#17201b)}
+/* An action inside a sentence reads as a link, not a boxed button in the middle of the text. */
+.p-shell p>.k-btn,.p-shell p>button.k-btn,.p-shell li>.k-btn:not(:only-child),.p-shell .s2-intro .k-btn{display:inline;min-height:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;color:#193e32;font:inherit;font-weight:500;text-decoration:underline;text-decoration-color:#b9c7be;text-underline-offset:3px;white-space:normal;vertical-align:baseline}
+.p-shell p>.k-btn:hover,.p-shell .s2-intro .k-btn:hover{background:none;text-decoration-color:#193e32}
+.p-shell .ro-filter select{width:auto!important;min-width:150px!important}
+.p-shell p>.k-link,.p-shell p>a.k-link,.p-shell li>p>.k-link{display:inline!important;min-height:0!important;padding:0!important;border:0!important;border-bottom:1px solid #b9c7be!important;border-radius:0!important;background:none!important;box-shadow:none!important;color:#193e32!important;font:inherit!important;font-weight:500!important;white-space:normal!important;vertical-align:baseline!important}
+.c-chart svg{width:100%;height:auto;max-width:100%}
+/* One avatar shape everywhere: a circle (profile switcher, profile pulse, account, people in lists). */
+.avatar,.sx-ava,.sx-ava-lg,.author-avatar,[class*="-avatar"]:not([class*="avatar-grid"]),[class*="avatar-"]:not([class*="avatar-grid"]),.p-profile .avatar,.workspace .avatar,.sx-photo,.sx-photo>*{border-radius:50%!important}
+
+/* Phone summaries fit their content: no orphan metric card or clipped pulse carousel. */
+@media(max-width:760px){
+ .app-shell .ro-stats3>.k-stats{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:0!important;background:#fff;border:1px solid #dce2e7;border-radius:12px;overflow:hidden}
+ .app-shell .ro-stats3>.k-stats>.k-stat{min-width:0;padding:14px 10px!important;gap:6px!important;align-content:start;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important}
+ .app-shell .ro-stats3>.k-stats>.k-stat+.k-stat{border-left:1px solid #e9edf0!important}
+ .app-shell .ro-stats3 .k-stat>span{font-size:11px!important;line-height:16px;min-height:32px;color:#667780;white-space:normal}
+ .app-shell .ro-stats3 .k-stat>strong{font-size:24px!important;font-weight:650!important;line-height:30px;letter-spacing:-.04em;white-space:nowrap;color:#263e4b}
+ .app-shell .ro-stats3 .k-stat>small{font-size:10px!important;line-height:15px;white-space:normal;color:#6b7c86}
+ .app-shell .px-profile-meta{display:none}
+ .app-shell .px-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;scroll-snap-type:none}
+ .app-shell .px-m{min-width:0;padding:12px 16px;gap:4px;border:0;border-top:1px solid #eef0ec;align-content:start}
+ .app-shell .px-m:first-child{grid-column:1/-1;grid-template-columns:1fr auto;align-items:center;border-top:0;padding:12px 16px}
+ .app-shell .px-m:first-child .px-bar{grid-column:1/-1;margin-top:3px;height:3px}
+ .app-shell .px-m:nth-child(3),.app-shell .px-m:nth-child(5){border-left:1px solid #eef0ec}
+ .app-shell .px-l{font-size:12px;line-height:16px}
+ .app-shell .px-v{font-size:23px;line-height:28px}
+ .app-shell .px-c{white-space:normal;overflow:visible;text-overflow:clip;font-size:10px;line-height:15px}
+ .app-shell .px-foot{padding:13px 16px;gap:12px}
+ .app-shell .px-foot>span:first-child{flex:1;min-width:0;gap:3px}
+ .app-shell .px-foot strong{font-size:12px;line-height:17px}
+ .app-shell .px-foot em{font-size:11px;line-height:16px}
+ .app-shell .px-act{flex-direction:column;align-items:flex-end;gap:10px}
+ .app-shell .px-act a,.app-shell .px-act button{font-size:11px;line-height:17px}
+}
+
+/* Calm mobile pulse: aligned readings; supporting explanations open on tap. */
+.px-metric-go{display:none}
+@media(max-width:760px){
+ .app-shell .px-id{padding:16px 18px;gap:10px}
+ .app-shell .px-row{display:flex;flex-direction:column;gap:0;padding:0 18px;border-top:1px solid #e9edf0;overflow:visible}
+ .app-shell .px-row .px-m,.app-shell .px-row .px-m:first-child{display:grid!important;grid-template-columns:minmax(0,1fr) auto 12px!important;align-items:center!important;gap:12px!important;min-height:48px;padding:11px 0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+ .app-shell .px-row .px-m+.px-m{border-top:1px solid #f0f2f3!important}
+ .app-shell .px-row .px-m .px-l{font-size:13px;line-height:20px;color:#5d6d78}
+ .app-shell .px-row .px-m .px-v{font-size:21px;line-height:25px;letter-spacing:-.035em;font-weight:600;color:#263c48;text-align:right;white-space:nowrap}
+ .app-shell .px-row .px-m .px-v small{font-size:11px;font-weight:400;color:#7f8e97}
+ .app-shell .px-row .px-c,.app-shell .px-row .px-bar{display:none!important}
+ .app-shell .px-metric-go{display:flex;color:#8b9aa4}
+ .app-shell .px-metric-go .icon{width:12px;height:12px}
+ .app-shell .px-row .px-m:hover .px-l{text-decoration:underline;text-decoration-color:#ed754f;text-underline-offset:4px}
+ .app-shell .px-foot{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:15px 18px;background:#fff}
+ .app-shell .px-foot>span:first-child{display:block;flex:initial}
+ .app-shell .px-foot strong,.app-shell .px-act>button{display:none}
+ .app-shell .px-foot em{font-size:12px;line-height:18px;font-weight:500;color:#18736b;white-space:nowrap}
+ .app-shell .px-act{display:block}
+ .app-shell .px-act a{font-size:12px;line-height:18px;font-weight:600;white-space:nowrap;color:#24566a}
+}
+/* Navigation hover and selection use text, without filled rounded boxes. */
+.sx-shell .p-sidebar .p-area-items a,.sx-shell .p-sidebar .p-nav>a,.sx-shell .p-sidebar .p-area-btn{box-shadow:none!important;background:transparent!important}
+.sx-shell .p-sidebar .p-area-items a:hover,.sx-shell .p-sidebar .p-nav>a:hover,.sx-shell .p-sidebar .p-area-btn:hover{background:transparent!important;box-shadow:none!important;color:#fff;text-decoration:underline;text-decoration-color:#ed8c66;text-underline-offset:5px;text-decoration-thickness:1px}
+.sx-shell .p-sidebar .p-area-items a.active,.sx-shell .p-sidebar .p-nav>a.active,.sx-shell .p-sidebar .p-area:has(.p-area-items a.active)>.p-area-btn{background:transparent!important;box-shadow:none!important;color:#fff;text-decoration:underline;text-decoration-color:#f47850;text-underline-offset:5px;text-decoration-thickness:2px}
+
+/* Dashboard page headers are compact labels and tools, rather than another card. */
+.app-shell:not(.dv-shell) .app-main .p-head,
+.app-shell:not(.dv-shell) .app-main .page-title{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:space-between;flex-wrap:wrap;gap:12px 24px!important;width:100%;min-height:0!important;padding:0!important;margin:0 0 4px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.app-shell:not(.dv-shell) .app-main .p-head>div:first-child,
+.app-shell:not(.dv-shell) .app-main .page-title>div:first-child{width:auto!important;max-width:none!important;min-width:0;flex:1 1 240px}
+.app-shell:not(.dv-shell) .app-main .p-head .k-eyebrow,
+.app-shell:not(.dv-shell) .app-main .page-title .eyebrow,
+.app-shell:not(.dv-shell) .app-main .p-head .h-page-intro,
+.app-shell:not(.dv-shell) .app-main .page-title>div>p{display:none!important}
+.app-shell:not(.dv-shell) .app-main .p-head .p-title{gap:10px;margin:0}
+.app-shell:not(.dv-shell) .app-main .p-head h1,
+.app-shell:not(.dv-shell) .app-main .page-title h1{font-size:26px!important;line-height:1.3!important;letter-spacing:-.035em;font-weight:650!important;margin:0!important}
+.app-shell:not(.dv-shell) .app-main .p-head-actions{display:flex!important;flex-wrap:wrap;align-items:center!important;justify-content:flex-end!important;gap:10px 16px!important;width:auto!important;max-width:none!important;padding:0!important;margin:0!important;border:0!important;background:transparent!important}
+.app-shell:not(.dv-shell) .app-main .p-head-actions>.k-btn{padding:3px 0!important;min-height:30px!important;border:0!important;background:transparent!important;box-shadow:none!important;font-size:12px}
+.app-shell:not(.dv-shell) .app-main .p-head-actions>.k-btn:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){
+ .app-shell:not(.dv-shell) .app-main .p-head,
+ .app-shell:not(.dv-shell) .app-main .page-title{gap:8px 14px!important;margin-bottom:0!important}
+ .app-shell:not(.dv-shell) .app-main .p-head>div:first-child,
+ .app-shell:not(.dv-shell) .app-main .page-title>div:first-child{flex:1 1 100%}
+ .app-shell:not(.dv-shell) .app-main .p-head h1,
+ .app-shell:not(.dv-shell) .app-main .page-title h1{font-size:23px!important;line-height:1.3!important}
+ .app-shell:not(.dv-shell) .app-main .p-head-actions{justify-content:flex-start!important;gap:8px 18px!important}
+ .app-shell:not(.dv-shell) .app-main .p-head-actions>.k-btn,
+ .app-shell:not(.dv-shell) .app-main .p-head-actions>.p-about>summary,
+ .app-shell:not(.dv-shell) .app-main .p-head-actions>.h-page-jump>summary{font-size:11px;min-height:28px!important;padding:3px 0!important}
+}
+
+.ui-page-tools{display:none}
+@media(max-width:760px){
+ .app-shell:not(.dv-shell) .app-main .ui-compact-head{position:relative;display:flex!important;flex-direction:row!important;align-items:center!important;flex-wrap:nowrap!important;gap:12px!important;background:#fff!important;border:0!important;border-bottom:1px solid #e0e6ea!important;border-radius:0!important;padding:12px 14px!important;margin:-10px -14px 0!important;width:calc(100% + 28px)!important;min-height:54px!important;z-index:15}
+ .app-shell:not(.dv-shell) .app-main .ui-compact-head>div:first-child{flex:1 1 auto!important;min-width:0;width:auto!important}
+ .app-shell:not(.dv-shell) .app-main .ui-compact-head h1{font-size:20px!important;line-height:26px!important;letter-spacing:-.025em}
+ .app-shell .ui-page-tools{display:grid;place-items:center;flex:none;width:32px;height:32px;border:1px solid #e1e7eb;border-radius:8px;background:#fff;color:#486273;cursor:pointer}
+ .ui-page-tools .icon{width:19px;height:19px}
+ .app-shell:not(.dv-shell) .app-main .ui-compact-head>.p-head-actions{display:none!important}
+ .app-shell:not(.dv-shell) .app-main .ui-compact-head.is-tools-open>.p-head-actions{display:flex!important;position:absolute;top:calc(100% + 6px);right:0;left:auto;flex-direction:column;align-items:stretch!important;justify-content:flex-start!important;width:min(290px,calc(100vw - 28px))!important;max-height:65dvh;overflow:auto;gap:3px!important;padding:10px 14px!important;border:1px solid #dce4ea!important;border-radius:10px;background:#fff!important;box-shadow:0 8px 25px #253e4b15}
+ .app-shell .ui-compact-head .p-head-actions>.p-about,.app-shell .ui-compact-head .p-head-actions>.h-page-jump{position:static;width:100%}
+ .app-shell .ui-compact-head .p-head-actions>.p-about>div,.app-shell .ui-compact-head .p-head-actions>.h-page-jump>nav{position:static!important;width:100%!important;max-height:45dvh;overflow:auto;margin-top:8px;box-shadow:none}
+ .app-shell .ui-compact-head .p-head-actions>button,.app-shell .ui-compact-head .p-head-actions summary{justify-content:flex-start!important;text-align:left;min-height:36px!important}
+ .app-shell .ui-compact-head .p-head-actions>.p-plan{display:none}
+}
+
+/* Website SEO summary (ws-brief), same language as the profile pulse: one card, readings split by hairlines, one slim action line. */
+.app-shell .ws-brief{border:1px solid #e7eae6!important;border-radius:14px!important;box-shadow:none!important}
+.app-shell .ws-brief-metrics{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:0!important;padding:0!important;margin:0!important}
+.app-shell .ws-brief-metrics>div{display:grid!important;grid-template-rows:none!important;gap:3px!important;align-content:start;padding:14px 18px 15px!important;border-left:1px solid #eef0ec;min-width:0}
+.app-shell .ws-brief-metrics>div:first-child{border-left:0}
+.app-shell .ws-brief-metrics dt{font-size:12px!important;line-height:16px!important;font-weight:400!important;color:#7a817c!important;max-width:none!important;min-height:0!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.app-shell .ws-brief-metrics dd{font-size:22px!important;line-height:1.15!important;font-weight:600!important;letter-spacing:-.03em!important;color:#17201b!important}
+.app-shell .ws-brief-metrics dd small{font-size:12px!important;font-weight:500!important;color:#9aa19c!important}
+.app-shell .ws-brief-caption,.app-shell .ws-brief .ws-brief-details{font-size:11.5px!important;line-height:16px!important;color:#9aa19c!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.app-shell .ws-brief .ws-brief-details{color:#193e32!important;font-weight:500}
+.app-shell .ws-brief-review{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:14px!important;padding:10px 18px!important;border-top:1px solid #eef0ec!important;background:#fafbf9!important;flex-wrap:nowrap!important}
+.app-shell .ws-brief-draft{gap:10px!important;min-width:0}
+.app-shell .ws-brief-file{display:flex!important;color:#7a817c!important}
+.app-shell .ws-brief-file .icon{width:16px!important;height:16px!important}
+.app-shell .ws-brief-review h2{font-size:13.5px!important;line-height:19px!important;font-weight:600!important;color:#17201b!important}
+.app-shell .ws-brief-review p{font-size:12px!important;line-height:16px!important;color:#7a817c!important;margin:1px 0 0!important}
+.app-shell .ws-brief-review .ws-button{width:auto!important;min-height:34px!important;padding:7px 13px!important;border-radius:8px!important;font-size:12.5px!important;font-weight:500!important;background:#191d1a!important;border-color:#191d1a!important;color:#fff!important;box-shadow:none!important}
+.app-shell .ws-brief-review .ws-button:hover{background:#2c322e!important}
+@media(max-width:600px){
+ .app-shell .ws-brief-metrics>div{padding:12px 12px 13px!important}
+ .app-shell .ws-brief-metrics dd{font-size:20px!important}
+ .app-shell .ws-brief-review{flex-wrap:wrap!important;padding:12px 14px!important}
+ .app-shell .ws-brief-file{display:none!important}
+ .app-shell .ws-brief-review .ws-button{width:100%!important;justify-content:center}
+}
+
+/* 2026-11-28: no dark text on the dark blue part of the sky. The workflow caption sits on the blue, so it goes white. */
+.v-workflow-stage .v-step-visual>small{color:rgba(255,255,255,.9)!important;text-shadow:0 1px 6px rgba(20,40,80,.25)}

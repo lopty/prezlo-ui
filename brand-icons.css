@@ -1,0 +1,3 @@
+/* Keep icon weight consistent without changing platform logos or chart artwork. */
+.pz-icon{fill:none!important;stroke:currentColor!important;stroke-width:1.8!important;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.pz-icon path{vector-effect:non-scaling-stroke}

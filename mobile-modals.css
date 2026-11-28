@@ -1,0 +1,44 @@
+/* Every modal on phones: a bottom sheet with a grab handle, a 20px title, 14px body text, even 20px side padding,
+   quieter secondary text and full-width actions pinned at the bottom. Desktop is untouched. */
+@media(max-width:640px){
+ /* ---- the sheet ---- */
+ .dz-backdrop{padding:0!important;place-items:end stretch!important;background:rgba(18,24,20,.38)}
+ .dz:not(.dz-side){position:relative;max-width:none!important;width:100%;border:0!important;border-radius:22px 22px 0 0!important;max-height:90dvh!important;box-shadow:0 -10px 40px rgba(16,24,20,.16)!important}
+ .dz-side{position:relative;border:0!important}
+ #dialog[open]{position:fixed;inset:auto 0 0 0!important;margin:0!important;width:100%!important;max-width:none!important;max-height:90dvh!important;border:0!important;border-radius:22px 22px 0 0!important;padding:30px 20px 20px!important;box-shadow:0 -10px 40px rgba(16,24,20,.16)}
+ #dialog::backdrop{background:rgba(18,24,20,.38)}
+ .dz:not(.dz-side):before,#dialog[open]:before{content:"";position:absolute;top:9px;left:50%;width:38px;height:4px;margin-left:-19px;border-radius:4px;background:#dde1dd;z-index:6}
+ /* ---- header ---- */
+ .dz-head{padding:28px 20px 4px!important;gap:12px!important}
+ .dz-head h2,#dialog[open]>h2{font-size:20px!important;font-weight:600!important;letter-spacing:-.02em!important;line-height:1.25!important;color:#17201b!important}
+ .dz-head p{font-size:13.5px!important;line-height:1.5!important;margin-top:4px!important;color:#7a817c!important}
+ .dz-eyebrow,#dialog[open]>.eyebrow{font-size:10.5px!important;margin-bottom:4px!important}
+ .dz-x{width:30px!important;height:30px!important;font-size:22px!important;margin:-4px -6px 0 0}
+ #dialog[open]>.dialog-close{top:22px!important;right:14px!important}
+ /* ---- body ---- */
+ .dz-body{padding:14px 20px 18px!important;gap:16px!important;font-size:14px!important;line-height:1.55!important}
+ .dz-body h3,#dialog[open] h3{font-size:15px!important;line-height:1.35!important}
+ .dz-body p,#dialog[open] p{font-size:14px;line-height:1.55}
+ .dz-body .dz-muted,.dz-body .da-meta,#dialog[open] .p-muted,#dialog[open] small{font-size:12.5px!important}
+ .dz-soft{border-radius:12px!important}
+ #dialog[open] input,#dialog[open] select,#dialog[open] textarea,.dz-field input,.dz-field select,.dz-field textarea{font-size:16px!important} /* stops iOS zooming into fields */
+ /* ---- actions: pinned, full width ---- */
+ .dz-foot{position:sticky;bottom:0;padding:10px 20px calc(14px + env(safe-area-inset-bottom))!important;background:#fff!important;box-shadow:0 -1px 0 #f0f2ef;gap:8px!important}
+ .dz-foot .dz-btn{flex:1 1 0!important;min-height:44px;border-radius:12px!important;justify-content:center}
+ /* chip / tab rows inside a sheet: one swipeable line instead of wrapping */
+ #dialog[open] .cz-modal-signals,.dz-body .da-tabs{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;margin-right:-20px!important;padding-right:20px!important}
+ #dialog[open] .cz-modal-signals::-webkit-scrollbar,.dz-body .da-tabs::-webkit-scrollbar{display:none}
+ #dialog[open] .cz-modal-signals>*,.dz-body .da-tabs>*{flex:none!important;white-space:nowrap}
+ /* ---- AI model detail: calmer, less to read at once ---- */
+ .pm{gap:18px!important}
+ .pm-sum{font-size:14px!important;color:#4d5550!important}
+ .pm-gaps>li{padding:14px 0!important}
+ .pm-desc{font-size:13.5px!important;color:#4d5550!important}
+ .pm-src{font-size:12px!important}
+ .pm-fix{margin-top:10px!important}
+ .pm-fix p{font-size:13px!important;color:#2c332e!important}
+}
+@media(max-width:360px){
+ .dz-head,.dz-body,.dz-foot{padding-left:16px!important;padding-right:16px!important}
+ #dialog[open]{padding-left:16px!important;padding-right:16px!important}
+}

@@ -1,0 +1,123 @@
+/* Website health card (ws-hero.js). Three columns that start on the same line and share one caption style.
+   Colour is used once: the two drafts. Everything else is ink, soft grey and white. */
+.ws-summary-pair[data-wh]{display:block!important;grid-template-columns:none!important;gap:0!important}
+.wh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);background:#fff;border:1px solid #e8ebe7;border-radius:16px;overflow:hidden}
+.wh-col{padding:22px 24px 24px;min-width:0;display:flex;flex-direction:column}
+.wh-col+.wh-col{border-left:1px solid #f0f2ef}
+.wh-cap{display:flex;justify-content:space-between;align-items:center;gap:10px;height:20px;margin-bottom:18px;font-size:12.5px;font-weight:500;color:#8a918c}
+.wh-quiet{border:0;background:none;padding:0;font:inherit;color:#193e32;cursor:pointer}
+.wh-quiet:hover{text-decoration:underline;text-underline-offset:3px}
+.wh-count{font-variant-numeric:tabular-nums}
+/* health */
+.wh-dial{position:relative;width:136px;align-self:flex-start}
+.wh-gauge{display:block;width:136px;height:76px}
+.wh-g-bg,.wh-g-fg{fill:none;stroke-width:8;stroke-linecap:round}
+.wh-g-bg{stroke:#eff2ef}
+.wh-g-fg{stroke:#193e32;transition:stroke-dashoffset .7s cubic-bezier(.2,.8,.2,1)}
+.wh-num{position:absolute;left:0;right:0;bottom:0;text-align:center;line-height:1}
+.wh-num strong{font-size:32px;font-weight:600;letter-spacing:-.045em;color:#141a16}
+.wh-num span{font-size:12px;color:#a3aaa5;margin-left:2px}
+.wh-facts{display:flex;gap:22px;margin:18px 0 0}
+.wh-facts>div{display:flex;align-items:baseline;gap:5px}
+.wh-facts dd{margin:0;font-size:15px;font-weight:600;color:#141a16;font-variant-numeric:tabular-nums}
+.wh-facts dt{font-size:12.5px;color:#8a918c}
+.wh-facts dd button{border:0;background:none;padding:0;font:inherit;color:#193e32;cursor:pointer;text-decoration:underline;text-decoration-color:#c5d1c9;text-underline-offset:3px}
+/* pages */
+.wh-map{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:4px;max-width:340px}
+.wh-p{display:block;aspect-ratio:1;border-radius:3px;background:#e3eae5}
+.wh-p.draft{background:#e07a52}
+.wh-p.off{background:transparent;box-shadow:inset 0 0 0 1px #cfd6d1}
+.wh-map .wh-p{transition:transform .15s ease,background .15s ease}
+.wh-map .wh-p:hover{transform:scale(1.25)}
+.wh-map .wh-p.read:hover{background:#c9d6cd}
+.wh-legend{display:flex;gap:16px;margin:16px 0 0;font-size:12.5px;color:#8a918c}
+.wh-legend span{display:inline-flex;align-items:center;gap:7px}
+.wh-legend .wh-p{width:9px;height:9px;border-radius:2px}
+/* next step */
+.wh-next h3{margin:0;font-size:17px;font-weight:600;letter-spacing:-.02em;line-height:1.3;color:#141a16}
+.wh-next p{margin:6px 0 0;font-size:13px;line-height:1.55;color:#6b726d;max-width:300px}
+.wh-btn{align-self:flex-start;margin-top:auto;min-height:36px;padding:8px 15px;border-radius:999px;border:0;background:#141a16;color:#fff;font:inherit;font-size:13px;font-weight:500;cursor:pointer;transition:background .15s ease,transform .15s ease}
+.wh-next .wh-btn{margin-top:18px}
+.wh-btn:after{content:"→";margin-left:8px;display:inline-block;transition:transform .15s ease}
+.wh-btn:hover{background:#2a322d}
+.wh-btn:hover:after{transform:translateX(2px)}
+/* tablet: health and pages side by side, next step as one row underneath */
+@media(max-width:1100px){
+ .wh{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+ .wh-next{grid-column:1/-1;border-left:0!important;border-top:1px solid #f0f2ef;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"cap btn" "title btn" "text btn";column-gap:20px;padding-top:18px;padding-bottom:18px}
+ .wh-next .wh-cap{grid-area:cap;margin-bottom:6px}
+ .wh-next h3{grid-area:title}
+ .wh-next p{grid-area:text;max-width:none}
+ .wh-next .wh-btn{grid-area:btn;align-self:center;margin:0}
+}
+/* phone: one column */
+@media(max-width:640px){
+ .wh{grid-template-columns:1fr}
+ .wh-col{padding:18px 18px 20px}
+ .wh-col+.wh-col{border-left:0;border-top:1px solid #f0f2ef}
+ .wh-cap{margin-bottom:14px}
+ .wh-map{max-width:none}
+ .wh-next{display:flex;flex-direction:column}
+ .wh-next .wh-btn{align-self:stretch;margin-top:16px;text-align:center}
+}
+.wh-p{background:#d9e3dc}.wh-p.off{box-shadow:inset 0 0 0 1.2px #c3ccc6}
+
+/* Gauge v3: segmented track, gradient sweep, glowing tip, count-up number. Facts as three small tiles with a colour dot each. */
+.wh-dial{width:168px;margin:2px 0 0}
+.wh-gauge{width:168px;height:96px;overflow:visible}
+.wh-g-track{fill:none;stroke:#edf0ed;stroke-width:9;stroke-linecap:butt;stroke-dasharray:3.2 2.6}
+.wh-g-fg{fill:none;stroke-width:9;stroke-linecap:round;stroke-dasharray:var(--len);stroke-dashoffset:var(--off);animation:wh-sweep 1s cubic-bezier(.22,1,.36,1) both}
+@keyframes wh-sweep{from{stroke-dashoffset:var(--len)}to{stroke-dashoffset:var(--off)}}
+.wh-g-tip{animation:wh-tip .5s .75s ease both}
+@keyframes wh-tip{from{opacity:0;transform:scale(.4);transform-origin:var(--x) var(--y)}to{opacity:1;transform:none}}
+.wh-g-end{font-size:8.5px;fill:#a3aaa5;font-family:inherit}
+.wh-num{bottom:14px}
+.wh-num strong{font-size:36px;font-variant-numeric:tabular-nums;background:linear-gradient(180deg,#141a16,#3a4a40);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wh-num span{font-size:12.5px}
+.wh-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0 0}
+.wh-facts>div,.wh-facts>button{display:grid;gap:2px;align-content:start;text-align:left;padding:9px 11px;border-radius:11px;background:#f6f8f6;border:0;font:inherit;min-width:0}
+.wh-facts>button{cursor:pointer;transition:background .15s ease}
+.wh-facts>button:hover{background:#fdf3e6}
+.wh-facts dd{margin:0;font-size:17px;font-weight:600;letter-spacing:-.02em;color:#141a16;display:flex;align-items:center;gap:7px}
+.wh-facts dd:before{content:"";width:7px;height:7px;border-radius:50%;flex:none}
+.wh-facts .ok dd:before{background:#2fae7c;box-shadow:0 0 0 3px #e2f4ea}
+.wh-facts .off dd:before{background:#b7bfba;box-shadow:0 0 0 3px #eef1ee}
+.wh-facts .warn dd:before{background:#f0a23c;box-shadow:0 0 0 3px #fdf0dc}
+.wh-facts dt{font-size:12px;color:#8a918c;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(prefers-reduced-motion:reduce){.wh-g-fg,.wh-g-tip{animation:none}}
+@media(max-width:640px){.wh-dial{align-self:center}.wh-facts{gap:6px}.wh-facts>div,.wh-facts>button{padding:8px 9px}}
+/* Facts without boxes: one row, thin dividers, dot beside the label. */
+.wh-facts{display:flex;gap:0;margin:18px 0 0}
+.wh-facts>div,.wh-facts>button{display:grid;gap:3px;padding:0 18px;border-radius:0;background:none!important;border:0;border-left:1px solid #edf0ed}
+.wh-facts>:first-child{padding-left:0;border-left:0}
+.wh-facts dd{font-size:20px;letter-spacing:-.03em;gap:0}
+.wh-facts dd:before{content:none}
+.wh-facts dt{display:flex;align-items:center;gap:6px;font-size:12px}
+.wh-facts dt:before{content:"";width:6px;height:6px;border-radius:50%;flex:none}
+.wh-facts .ok dt:before{background:#2fae7c}
+.wh-facts .off dt:before{background:#b7bfba}
+.wh-facts .warn dt:before{background:#f0a23c}
+.wh-facts>button:hover dd{color:#b8742a}
+@media(max-width:640px){.wh-facts>div,.wh-facts>button{padding:0 14px}.wh-facts>:first-child{padding-left:0}}
+/* Facts and legend removed: the three columns now share one height. */
+.wh-col{justify-content:flex-start}
+.wh-dial{margin-top:0}
+/* v5: one shared bottom line, smaller gauge column, the action as a text link. */
+@media(min-width:1101px){.wh{grid-template-columns:minmax(0,.78fr) minmax(0,1.15fr) minmax(0,1fr)}}
+.wh-col{padding:18px 22px 18px;justify-content:flex-start}
+.wh-col>:last-child{margin-top:auto}
+.wh-cap{margin-bottom:12px}
+.wh-dial{width:132px;align-self:flex-start}
+.wh-gauge{width:132px;height:76px}
+.wh-num{bottom:11px}
+.wh-num strong{font-size:29px}
+.wh-num span{font-size:11.5px}
+.wh-g-end{font-size:9px}
+.wh-map{gap:4px;max-width:330px}
+.wh-next h3{font-size:16px}
+.wh-next p{margin-top:4px;font-size:12.5px;line-height:1.5}
+.wh-btn,.wh-next .wh-btn{align-self:flex-start;min-height:0;padding:0;margin-top:10px;border-radius:0;background:none!important;color:#193e32;font-size:13px;font-weight:600}
+.wh-btn:after{content:"→";margin-left:6px}
+.wh-btn:hover{background:none;color:#0f2a20;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#b9c7be}
+@media(max-width:1100px){.wh-next .wh-btn{align-self:center;margin:0}}
+@media(max-width:640px){.wh-col>:last-child{margin-top:0}.wh-next .wh-btn{align-self:flex-start;margin-top:12px;width:auto;text-align:left}.wh-dial{align-self:center}}

@@ -1,0 +1,582 @@
+{
+  "desktop": [
+    {
+      "art": "ed-stage ed-local-businesses",
+      "overflow": false,
+      "route": "#/solutions/local-businesses",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-service-businesses",
+      "overflow": false,
+      "route": "#/solutions/service-businesses",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-legal",
+      "overflow": false,
+      "route": "#/solutions/legal",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-accounting",
+      "overflow": false,
+      "route": "#/solutions/accounting",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-financial-services",
+      "overflow": false,
+      "route": "#/solutions/financial-services",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-real-estate",
+      "overflow": false,
+      "route": "#/solutions/real-estate",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-healthcare",
+      "overflow": false,
+      "route": "#/solutions/healthcare",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-education",
+      "overflow": false,
+      "route": "#/solutions/education",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-travel",
+      "overflow": false,
+      "route": "#/solutions/travel",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-logistics",
+      "overflow": false,
+      "route": "#/solutions/logistics",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-marketing-agencies",
+      "overflow": false,
+      "route": "#/solutions/marketing-agencies",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-track-and-measure",
+      "overflow": false,
+      "route": "#/features/track-and-measure",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-compare-and-benchmark",
+      "overflow": false,
+      "route": "#/features/compare-and-benchmark",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-get-found-and-verified",
+      "overflow": false,
+      "route": "#/features/get-found-and-verified",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-diagnose-and-fix",
+      "overflow": false,
+      "route": "#/features/diagnose-and-fix",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-connect-and-transact",
+      "overflow": false,
+      "route": "#/features/connect-and-transact",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-grow-and-automate",
+      "overflow": false,
+      "route": "#/features/grow-and-automate",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-trust-api",
+      "overflow": false,
+      "route": "#/features/trust-api",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-growth-roadmap",
+      "overflow": false,
+      "route": "#/features/growth-roadmap",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-market-usa",
+      "overflow": false,
+      "route": "#/ai-visibility-tool-usa",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-market-uk",
+      "overflow": false,
+      "route": "#/ai-visibility-tool-uk",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-market-australia",
+      "overflow": false,
+      "route": "#/ai-visibility-tool-australia",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-market-singapore",
+      "overflow": false,
+      "route": "#/ai-visibility-tool-singapore",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-market-canada",
+      "overflow": false,
+      "route": "#/ai-visibility-tool-canada",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-market-uae",
+      "overflow": false,
+      "route": "#/ai-visibility-tool-uae",
+      "w": 1440
+    },
+    {
+      "art": "ed-stage ed-market-india",
+      "overflow": false,
+      "route": "#/ai-visibility-tool-india",
+      "w": 1440
+    }
+  ],
+  "mobile": [
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/solutions/local-businesses",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/solutions/service-businesses",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/solutions/legal",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/solutions/accounting",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/solutions/financial-services",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/solutions/real-estate",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/solutions/healthcare",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/solutions/education",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/solutions/travel",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/solutions/logistics",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/solutions/marketing-agencies",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/features/track-and-measure",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/features/compare-and-benchmark",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/features/get-found-and-verified",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/features/diagnose-and-fix",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/features/connect-and-transact",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/features/grow-and-automate",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/features/trust-api",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/features/growth-roadmap",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/ai-visibility-tool-usa",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/ai-visibility-tool-uk",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/ai-visibility-tool-australia",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/ai-visibility-tool-singapore",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/ai-visibility-tool-canada",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/ai-visibility-tool-uae",
+      "w": 390
+    },
+    {
+      "badCopy": false,
+      "overflow": false,
+      "route": "#/ai-visibility-tool-india",
+      "w": 390
+    }
+  ],
+  "small": [
+    {
+      "overflow": false,
+      "route": "#/solutions/local-businesses",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/solutions/service-businesses",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/solutions/legal",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/solutions/accounting",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/solutions/financial-services",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/solutions/real-estate",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/solutions/healthcare",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/solutions/education",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/solutions/travel",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/solutions/logistics",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/solutions/marketing-agencies",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/features/track-and-measure",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/features/compare-and-benchmark",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/features/get-found-and-verified",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/features/diagnose-and-fix",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/features/connect-and-transact",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/features/grow-and-automate",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/features/trust-api",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/features/growth-roadmap",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/ai-visibility-tool-usa",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/ai-visibility-tool-uk",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/ai-visibility-tool-australia",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/ai-visibility-tool-singapore",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/ai-visibility-tool-canada",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/ai-visibility-tool-uae",
+      "w": 320
+    },
+    {
+      "overflow": false,
+      "route": "#/ai-visibility-tool-india",
+      "w": 320
+    }
+  ],
+  "tablet": [
+    {
+      "overflow": false,
+      "route": "#/solutions/local-businesses",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/solutions/service-businesses",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/solutions/legal",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/solutions/accounting",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/solutions/financial-services",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/solutions/real-estate",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/solutions/healthcare",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/solutions/education",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/solutions/travel",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/solutions/logistics",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/solutions/marketing-agencies",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/features/track-and-measure",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/features/compare-and-benchmark",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/features/get-found-and-verified",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/features/diagnose-and-fix",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/features/connect-and-transact",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/features/grow-and-automate",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/features/trust-api",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/features/growth-roadmap",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/ai-visibility-tool-usa",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/ai-visibility-tool-uk",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/ai-visibility-tool-australia",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/ai-visibility-tool-singapore",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/ai-visibility-tool-canada",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/ai-visibility-tool-uae",
+      "w": 768
+    },
+    {
+      "overflow": false,
+      "route": "#/ai-visibility-tool-india",
+      "w": 768
+    }
+  ]
+}

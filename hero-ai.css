@@ -1,0 +1,45 @@
+/* hero-ai.js: larger headline, floating AI marks in the side gutters, slow orbit rings, a row of marks on smaller screens. */
+
+/* bigger headline, same Manrope 500 and tight tracking as the landing */
+.v-hero h1{font-size:88px!important;line-height:1.02!important;letter-spacing:-.05em!important}
+@media(max-width:1100px){.v-hero h1{font-size:68px!important}}
+@media(max-width:700px){.v-hero h1{font-size:46px!important;line-height:1.04!important;letter-spacing:-.045em!important}}
+@media(max-width:360px){.v-hero h1{font-size:40px!important}}
+
+.v-hero{position:relative;isolation:isolate}
+.ha{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.ha-rings{position:absolute;left:50%;top:40px;width:1200px;height:520px;margin-left:-600px;fill:none;stroke:#c9d6e2;stroke-width:1;stroke-dasharray:3 7;opacity:.6;animation:ha-spin 60s linear infinite;transform-origin:50% 50%}
+.ha-rings ellipse+ellipse{stroke:#d9e2ea;opacity:.8}
+@keyframes ha-spin{to{transform:rotate(360deg)}}
+.ha-tile{position:absolute;display:grid;place-items:center;width:var(--s);height:var(--s);margin-left:calc(var(--s) / -2);border-radius:18px;background:#fff;box-shadow:0 18px 40px -18px rgba(30,50,80,.38),0 0 0 1px rgba(20,30,40,.04);pointer-events:auto;opacity:0;transform:translateY(14px) scale(.85);animation:ha-in .7s cubic-bezier(.2,.9,.25,1.2) forwards,ha-float 7s ease-in-out infinite;animation-delay:calc(.25s + var(--i) * .09s),calc(1s + var(--i) * .35s);transition:box-shadow .25s ease}
+.ha-tile:nth-child(even){border-radius:50%}
+.ha-tile svg{width:46%;height:46%}
+.ha-tile:hover{box-shadow:0 22px 46px -16px rgba(30,50,80,.45),0 0 0 1px rgba(20,30,40,.06)}
+.ha-tile:after{content:"";position:absolute;inset:-6px;border-radius:inherit;border:1px solid rgba(255,255,255,.8);opacity:0;animation:ha-ping 4.8s ease-out infinite;animation-delay:calc(1.4s + var(--i) * .6s)}
+@keyframes ha-in{to{opacity:1;transform:none}}
+@keyframes ha-float{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -9px;rotate:-2deg}}
+@keyframes ha-ping{0%{opacity:.9;transform:scale(1)}60%,100%{opacity:0;transform:scale(1.35)}}
+
+/* small screens: one row of marks above the headline instead */
+.ha-row{display:none;justify-content:center;flex-wrap:wrap;gap:8px;margin:0 auto 22px}
+.ha-chip{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#fff;box-shadow:0 10px 22px -14px rgba(30,50,80,.45),0 0 0 1px rgba(20,30,40,.05);opacity:0;transform:translateY(8px);animation:ha-in .5s ease forwards,ha-float 6s ease-in-out infinite;animation-delay:calc(.2s + var(--i) * .07s),calc(.8s + var(--i) * .3s)}
+.ha-chip svg{width:19px;height:19px}
+@media(max-width:1239px){.ha-tile{display:none}.ha-row{display:flex}.ha-rings{width:900px;margin-left:-450px;opacity:.45}}
+@media(max-width:700px){.ha-chip{width:34px;height:34px;border-radius:10px}.ha-chip svg{width:17px;height:17px}.ha-row{gap:6px;margin-bottom:18px}.ha-rings{display:none}}
+@media(prefers-reduced-motion:reduce){.ha-tile,.ha-chip{animation:none!important;opacity:1!important;transform:none!important}.ha-rings,.ha-tile:after{animation:none!important}}
+
+/* Brand row in its own white section under the hero; the sky ends at the hero (2026-11-28) */
+.v-intro-sky{overflow:hidden}
+.v-hero{padding-bottom:96px!important}
+.ha-brands{position:relative;z-index:1;background:#fff;padding:44px 0 52px;border-top:1px solid #eef0ee;border-bottom:1px solid #eef0ee}
+.ha-brands .v-brands{width:auto!important;max-width:none!important;margin:0!important;padding:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;text-align:center}
+.ha-brands .v-brands>p{margin:0 0 22px!important;font-size:13px;color:#8a918c!important;text-shadow:none!important}
+.ha-brands .v-brand-row span{color:#3d4548!important;opacity:1!important;text-shadow:none!important}
+
+@media(max-width:700px){.v-hero{padding-bottom:56px!important}.ha-brands{padding:30px 0 34px}}
+/* the white band sits inside the sky wrapper: cover the sky fully and end it cleanly */
+.ha-brands{margin:0 -30px;padding-left:30px;padding-right:30px}
+@media(max-width:500px){.ha-brands{margin:0 -12px;padding-left:12px;padding-right:12px}}
+/* the sky ends at the hero: sections after the brand band sit on the page's plain background */
+.ha-brands~*{position:relative;z-index:1;background:#f9f9f9}
+.v-intro-sky>.v-grid-art{z-index:0}

@@ -1,0 +1,1020 @@
+{
+  "date": "2026-11-27",
+  "checks": [
+    {
+      "cozy": true,
+      "heading": "Command Centre",
+      "overflow": false,
+      "r": "/app",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Automations",
+      "overflow": false,
+      "r": "/app/automations",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Add-ons",
+      "overflow": false,
+      "r": "/app/addons",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Plans & billing",
+      "overflow": false,
+      "r": "/app/billing",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Forum",
+      "overflow": false,
+      "r": "/app/forum",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Partner Specs",
+      "overflow": false,
+      "r": "/app/partner-specs",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "What shall we work on?",
+      "overflow": false,
+      "r": "/app/agent",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Growth Roadmap",
+      "overflow": false,
+      "r": "/app/p/growth-guide",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Company details",
+      "overflow": false,
+      "r": "/app/p/company",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Name & contact",
+      "overflow": false,
+      "r": "/app/p/contact",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Brand voice & documents",
+      "overflow": false,
+      "r": "/app/p/rules",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Keywords & specialties",
+      "overflow": false,
+      "r": "/app/p/keywords",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Ideal customers",
+      "overflow": false,
+      "r": "/app/p/icp",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Locations",
+      "overflow": false,
+      "r": "/app/p/location",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Website, social links & publishing",
+      "overflow": false,
+      "r": "/app/p/links",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Verify your profile",
+      "overflow": false,
+      "r": "/app/p/trust",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Licenses & certificates",
+      "overflow": false,
+      "r": "/app/p/credentials",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Work experience",
+      "overflow": false,
+      "r": "/app/p/experience",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Projects & achievements",
+      "overflow": false,
+      "r": "/app/p/portfolio",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Customer reviews",
+      "overflow": false,
+      "r": "/app/p/testimonials",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Questions & answers",
+      "overflow": false,
+      "r": "/app/p/faq",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Product photos & videos",
+      "overflow": false,
+      "r": "/app/p/showcase",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Website badge",
+      "overflow": false,
+      "r": "/app/p/badge",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Visibility audit",
+      "overflow": false,
+      "r": "/app/p/audit",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "AI mentions",
+      "overflow": false,
+      "r": "/app/p/mentions",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Competitors",
+      "overflow": false,
+      "r": "/app/p/competitors",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Visitors",
+      "overflow": false,
+      "r": "/app/p/visitors",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Content opportunities",
+      "overflow": false,
+      "r": "/app/p/analysis",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Industry comparison",
+      "overflow": false,
+      "r": "/app/p/benchmark",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Findings & tests",
+      "overflow": false,
+      "r": "/app/p/playbook",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Website SEO",
+      "overflow": false,
+      "r": "/app/p/schema",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Articles",
+      "overflow": false,
+      "r": "/app/p/press",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Build citations",
+      "overflow": false,
+      "r": "/app/p/distribution",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Link exchanges",
+      "overflow": false,
+      "r": "/app/p/backlinks",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Product updates",
+      "overflow": false,
+      "r": "/app/p/releases",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Work history",
+      "overflow": false,
+      "r": "/app/p/engine",
+      "width": 1440
+    },
+    {
+      "cozy": true,
+      "heading": "Command Centre",
+      "overflow": false,
+      "r": "/app",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Automations",
+      "overflow": false,
+      "r": "/app/automations",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Add-ons",
+      "overflow": false,
+      "r": "/app/addons",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Plans & billing",
+      "overflow": false,
+      "r": "/app/billing",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Forum",
+      "overflow": false,
+      "r": "/app/forum",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Partner Specs",
+      "overflow": false,
+      "r": "/app/partner-specs",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "What shall we work on?",
+      "overflow": false,
+      "r": "/app/agent",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Growth Roadmap",
+      "overflow": false,
+      "r": "/app/p/growth-guide",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Company details",
+      "overflow": false,
+      "r": "/app/p/company",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Name & contact",
+      "overflow": false,
+      "r": "/app/p/contact",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Brand voice & documents",
+      "overflow": false,
+      "r": "/app/p/rules",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Keywords & specialties",
+      "overflow": false,
+      "r": "/app/p/keywords",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Ideal customers",
+      "overflow": false,
+      "r": "/app/p/icp",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Locations",
+      "overflow": false,
+      "r": "/app/p/location",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Website, social links & publishing",
+      "overflow": false,
+      "r": "/app/p/links",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Verify your profile",
+      "overflow": false,
+      "r": "/app/p/trust",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Licenses & certificates",
+      "overflow": false,
+      "r": "/app/p/credentials",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Work experience",
+      "overflow": false,
+      "r": "/app/p/experience",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Projects & achievements",
+      "overflow": false,
+      "r": "/app/p/portfolio",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Customer reviews",
+      "overflow": false,
+      "r": "/app/p/testimonials",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Questions & answers",
+      "overflow": false,
+      "r": "/app/p/faq",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Product photos & videos",
+      "overflow": false,
+      "r": "/app/p/showcase",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Website badge",
+      "overflow": false,
+      "r": "/app/p/badge",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Visibility audit",
+      "overflow": false,
+      "r": "/app/p/audit",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "AI mentions",
+      "overflow": false,
+      "r": "/app/p/mentions",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Competitors",
+      "overflow": false,
+      "r": "/app/p/competitors",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Visitors",
+      "overflow": false,
+      "r": "/app/p/visitors",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Content opportunities",
+      "overflow": false,
+      "r": "/app/p/analysis",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Industry comparison",
+      "overflow": false,
+      "r": "/app/p/benchmark",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Findings & tests",
+      "overflow": false,
+      "r": "/app/p/playbook",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Website SEO",
+      "overflow": false,
+      "r": "/app/p/schema",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Articles",
+      "overflow": false,
+      "r": "/app/p/press",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Build citations",
+      "overflow": false,
+      "r": "/app/p/distribution",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Link exchanges",
+      "overflow": false,
+      "r": "/app/p/backlinks",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Product updates",
+      "overflow": false,
+      "r": "/app/p/releases",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Work history",
+      "overflow": false,
+      "r": "/app/p/engine",
+      "width": 390
+    },
+    {
+      "cozy": true,
+      "heading": "Command Centre",
+      "overflow": false,
+      "r": "/app",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Automations",
+      "overflow": false,
+      "r": "/app/automations",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Add-ons",
+      "overflow": false,
+      "r": "/app/addons",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Plans & billing",
+      "overflow": false,
+      "r": "/app/billing",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Forum",
+      "overflow": false,
+      "r": "/app/forum",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Partner Specs",
+      "overflow": false,
+      "r": "/app/partner-specs",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "What shall we work on?",
+      "overflow": false,
+      "r": "/app/agent",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Growth Roadmap",
+      "overflow": false,
+      "r": "/app/p/growth-guide",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Company details",
+      "overflow": false,
+      "r": "/app/p/company",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Name & contact",
+      "overflow": false,
+      "r": "/app/p/contact",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Brand voice & documents",
+      "overflow": false,
+      "r": "/app/p/rules",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Keywords & specialties",
+      "overflow": false,
+      "r": "/app/p/keywords",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Ideal customers",
+      "overflow": false,
+      "r": "/app/p/icp",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Locations",
+      "overflow": false,
+      "r": "/app/p/location",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Website, social links & publishing",
+      "overflow": false,
+      "r": "/app/p/links",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Verify your profile",
+      "overflow": false,
+      "r": "/app/p/trust",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Licenses & certificates",
+      "overflow": false,
+      "r": "/app/p/credentials",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Work experience",
+      "overflow": false,
+      "r": "/app/p/experience",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Projects & achievements",
+      "overflow": false,
+      "r": "/app/p/portfolio",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Customer reviews",
+      "overflow": false,
+      "r": "/app/p/testimonials",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Questions & answers",
+      "overflow": false,
+      "r": "/app/p/faq",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Product photos & videos",
+      "overflow": false,
+      "r": "/app/p/showcase",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Website badge",
+      "overflow": false,
+      "r": "/app/p/badge",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Visibility audit",
+      "overflow": false,
+      "r": "/app/p/audit",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "AI mentions",
+      "overflow": false,
+      "r": "/app/p/mentions",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Competitors",
+      "overflow": false,
+      "r": "/app/p/competitors",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Visitors",
+      "overflow": false,
+      "r": "/app/p/visitors",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Content opportunities",
+      "overflow": false,
+      "r": "/app/p/analysis",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Industry comparison",
+      "overflow": false,
+      "r": "/app/p/benchmark",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Findings & tests",
+      "overflow": false,
+      "r": "/app/p/playbook",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Website SEO",
+      "overflow": false,
+      "r": "/app/p/schema",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Articles",
+      "overflow": false,
+      "r": "/app/p/press",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Build citations",
+      "overflow": false,
+      "r": "/app/p/distribution",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Link exchanges",
+      "overflow": false,
+      "r": "/app/p/backlinks",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Product updates",
+      "overflow": false,
+      "r": "/app/p/releases",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Work history",
+      "overflow": false,
+      "r": "/app/p/engine",
+      "width": 320
+    },
+    {
+      "cozy": true,
+      "heading": "Command Centre",
+      "overflow": false,
+      "r": "/app",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Automations",
+      "overflow": false,
+      "r": "/app/automations",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Add-ons",
+      "overflow": false,
+      "r": "/app/addons",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Plans & billing",
+      "overflow": false,
+      "r": "/app/billing",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Forum",
+      "overflow": false,
+      "r": "/app/forum",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Partner Specs",
+      "overflow": false,
+      "r": "/app/partner-specs",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "What shall we work on?",
+      "overflow": false,
+      "r": "/app/agent",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Growth Roadmap",
+      "overflow": false,
+      "r": "/app/p/growth-guide",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Company details",
+      "overflow": false,
+      "r": "/app/p/company",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Name & contact",
+      "overflow": false,
+      "r": "/app/p/contact",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Brand voice & documents",
+      "overflow": false,
+      "r": "/app/p/rules",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Keywords & specialties",
+      "overflow": false,
+      "r": "/app/p/keywords",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Ideal customers",
+      "overflow": false,
+      "r": "/app/p/icp",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Locations",
+      "overflow": false,
+      "r": "/app/p/location",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Website, social links & publishing",
+      "overflow": false,
+      "r": "/app/p/links",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Verify your profile",
+      "overflow": false,
+      "r": "/app/p/trust",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Licenses & certificates",
+      "overflow": false,
+      "r": "/app/p/credentials",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Work experience",
+      "overflow": false,
+      "r": "/app/p/experience",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Projects & achievements",
+      "overflow": false,
+      "r": "/app/p/portfolio",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Customer reviews",
+      "overflow": false,
+      "r": "/app/p/testimonials",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Questions & answers",
+      "overflow": false,
+      "r": "/app/p/faq",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Product photos & videos",
+      "overflow": false,
+      "r": "/app/p/showcase",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Website badge",
+      "overflow": false,
+      "r": "/app/p/badge",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Visibility audit",
+      "overflow": false,
+      "r": "/app/p/audit",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "AI mentions",
+      "overflow": false,
+      "r": "/app/p/mentions",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Competitors",
+      "overflow": false,
+      "r": "/app/p/competitors",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Visitors",
+      "overflow": false,
+      "r": "/app/p/visitors",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Content opportunities",
+      "overflow": false,
+      "r": "/app/p/analysis",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Industry comparison",
+      "overflow": false,
+      "r": "/app/p/benchmark",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Findings & tests",
+      "overflow": false,
+      "r": "/app/p/playbook",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Website SEO",
+      "overflow": false,
+      "r": "/app/p/schema",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Articles",
+      "overflow": false,
+      "r": "/app/p/press",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Build citations",
+      "overflow": false,
+      "r": "/app/p/distribution",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Link exchanges",
+      "overflow": false,
+      "r": "/app/p/backlinks",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Product updates",
+      "overflow": false,
+      "r": "/app/p/releases",
+      "width": 1024
+    },
+    {
+      "cozy": true,
+      "heading": "Work history",
+      "overflow": false,
+      "r": "/app/p/engine",
+      "width": 1024
+    }
+  ],
+  "interactions": [
+    "All five score modals and in-modal switching",
+    "Chat open, send, expand, close and current-page context",
+    "Expanded conversion and source tables at 320px",
+    "All resource entries through View all",
+    "Active assistant and setup-guide distinction"
+  ]
+}
