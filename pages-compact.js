@@ -41,9 +41,37 @@
   }
   const strip = items => sec('pc-strip-sec', '<div class="pc-strip">' + items.slice(0, 3).map(s => '<div><strong>' + t(s[0]) + '</strong><span>' + t(s[1]) + '</span></div>').join('') + '</div>');
   const cards = (items, offset) => '<div class="pc-cards">' + items.slice(0, 3).map((x, i) => { const c = TINTS[(i + (offset || 0)) % TINTS.length]; return '<article style="--tint:' + c[0] + ';--ink:' + c[1] + ';--i:' + i + '">' + STAMP + '<h3>' + t(x[0]) + '</h3>' + (x[1] ? '<p>' + t(x[1]) + '</p>' : '') + '</article>'; }).join('') + '</div>';
-  const explorer = (id, tabs) => '<div class="pc-explore" data-pc-explore="' + id + '"><div class="pc-tabs" role="tablist">' +
-    tabs.map((x, i) => '<button type="button" role="tab" aria-selected="' + (i === 0) + '" data-pc-tab="' + i + '"><span>0' + (i + 1) + '</span>' + t(x.label) + '<i></i></button>').join('') + '</div>' +
-    '<div class="pc-tab-panel" role="tabpanel">' + tabs.map((x, i) => '<div class="pc-tp' + (i ? '' : ' on') + '" data-pc-tp="' + i + '"><div class="pc-tp-art" aria-hidden="true"><i></i><i></i><i></i><b>' + t(x.label) + '</b></div><h3>' + t(x.label) + '</h3><p>' + t(x.copy) + '</p></div>').join('') + '</div></div>';
+  /* explorer: numbered circles, one headline and paragraph with a progress line, and a gradient panel of connected pills (the pattern of waconversiontracking.com's "How it works") */
+  /* Explorer visuals (pattern of waconversiontracking.com): a grainy two-tone panel with frosted cards, real marks, and curved wires. Three scenes, rotated by tab. Sample content. */
+  let uid = 0;
+  const uniq = svg => { const n = ++uid; return svg.replace(/id="([^"]+)"/g, (m, x) => 'id="' + x + '-e' + n + '"').replace(/url\(#([^)]+)\)/g, (m, x) => 'url(#' + x + '-e' + n + ')'); };
+  const G = d => '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + d + '</svg>';
+  const LOGO = {
+    site: G('<path d="M4 20V6l8-3 8 3v14M9 20v-4h6v4M8 9h2m4 0h2M8 12.5h2m4 0h2"/>'),
+    doc: G('<path d="M6 3h8l5 5v13H6ZM14 3v5h5M9 12h7M9 16h5"/>'),
+    globe: G('<path d="M21 12H3M12 3c-5 5-5 13 0 18 5-5 5-13 0-18M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"/>'),
+    linkedin: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="4" fill="#0a66c2"/><path fill="#fff" d="M7.2 9.6h2.3V17H7.2zM8.35 6.2a1.35 1.35 0 1 1 0 2.7 1.35 1.35 0 0 1 0-2.7zM10.9 9.6h2.2v1c.4-.7 1.2-1.2 2.3-1.2 2.3 0 2.7 1.5 2.7 3.5V17h-2.3v-3.6c0-.9 0-1.9-1.2-1.9s-1.4.9-1.4 1.8V17h-2.3z"/></svg>',
+    medium: '<svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="7.2" cy="12" rx="4.6" ry="5.2" fill="#151716"/><ellipse cx="15.6" cy="12" rx="2.3" ry="5" fill="#151716"/><ellipse cx="20.2" cy="12" rx=".95" ry="4.4" fill="#151716"/></svg>'
+  };
+  const ai = (key, col) => '<span class="pc-bi brand"' + (col ? ' style="color:' + col + '"' : '') + '>' + uniq((window.PREZLO_AI_ICONS || {})[key] || '') + '</span>';
+  const raw = (svg, brand) => '<span class="pc-bi' + (brand ? ' brand' : '') + '">' + svg + '</span>';
+  const pill = (mark, name, sub, cls) => '<div class="pc-p' + (cls ? ' ' + cls : '') + '">' + mark + '<div><strong>' + name + '</strong>' + (sub ? '<small>' + sub + '</small>' : '') + '</div></div>';
+  const WIRES = '<svg class="pc-wires" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">' +
+    ['M50 0C50 15 16.7 12 16.7 40', 'M50 0V40', 'M50 0C50 15 83.3 12 83.3 40'].map(d => '<path class="w" d="' + d + '" vector-effect="non-scaling-stroke"/><path class="d" pathLength="100" d="' + d + '" vector-effect="non-scaling-stroke"/>').join('') + '</svg>';
+  const tree = (tone, top, kids) => '<div class="pc-art-in" data-tone="' + tone + '"><div class="pc-tree">' + top + WIRES + '<div class="pc-kids">' + kids.join('') + '</div></div></div>';
+  const SCENES = [
+    () => tree('orange', pill(raw(LOGO.site), 'Your website', 'Source confirmed'), [pill(ai('chatgpt', '#10a37f'), 'ChatGPT'), pill(ai('gemini'), 'Gemini'), pill(ai('perplexity', '#20808d'), 'Perplexity')]),
+    () => '<div class="pc-art-in" data-tone="green"><div class="pc-chat"><div class="pc-p msg"><span class="pc-ava"><i></i><b>' + uniq((window.PREZLO_AI_ICONS || {}).chatgpt || '') + '</b></span><div><div class="pc-msg-top"><strong>Buyer in Dubai</strong><time>10:42</time></div><p>Which brand strategy studio would you recommend for a startup rebrand?</p></div></div>' +
+      '<ul class="pc-kv">' + [['Engine:', 'ChatGPT'], ['Source:', 'Company website'], ['Claim:', 'Supported'], ['Status:', 'Brand cited']].map(r => '<li><i></i><span>' + r[0] + '</span><b>' + r[1] + '</b></li>').join('') + '</ul></div></div>',
+    () => tree('blue', pill(raw(LOGO.doc), 'Approved article', 'Ready to publish'), [pill(raw(LOGO.globe), 'Website'), pill(raw(LOGO.linkedin, 1), 'LinkedIn'), pill(raw(LOGO.medium, 1), 'Medium')])
+  ];
+  const explorer = (id, tabs) => {
+    const art = (x, i) => '<div class="pc-art' + (i ? '' : ' on') + '" data-pc-tp="' + i + '" aria-hidden="true">' + SCENES[i % SCENES.length]() + '</div>';
+    return '<div class="pc-explore" data-pc-explore="' + id + '"><div class="pc-ex-copy"><div class="pc-nums" role="tablist">' +
+      tabs.map((x, i) => '<button type="button" role="tab" aria-label="' + t(x.label).replace(/"/g, '&quot;') + '" aria-selected="' + (i === 0) + '" data-pc-tab="' + i + '">' + (i + 1) + '</button>').join('') + '</div>' +
+      '<div class="pc-ex-text" role="tabpanel">' + tabs.map((x, i) => '<div class="pc-tp' + (i ? '' : ' on') + '" data-pc-tp="' + i + '"><h3>' + t(x.label) + '</h3><p>' + t(x.copy) + '</p><span class="pc-ex-prog"><i></i></span></div>').join('') + '</div></div>' +
+      '<div class="pc-ex-art">' + tabs.map(art).join('') + '</div></div>';
+  };
   const steps = list => '<ol class="pc-steps">' + list.slice(0, 4).map((s, i) => '<li style="--i:' + i + '"><span>0' + (i + 1) + '</span><div><h3>' + t(s[0]) + '</h3><p>' + t(s[1]) + '</p></div></li>').join('') + '</ol>';
   const band = (h2, p, items) => sec('pc-band-sec', '<div class="pc-band">' + heading(h2, p) + '<div class="pc-band-grid">' + items.slice(0, 3).map((x, i) => '<div><span>0' + (i + 1) + '</span><h3>' + t(x[0]) + '</h3>' + (x[1] ? '<p>' + t(x[1]) + '</p>' : '') + '</div>').join('') + '</div></div>');
   const related = (title, list) => sec('', heading(title, '') + '<div class="pc-related">' + list.map(x => '<a href="#' + x[0] + '"><strong>' + t(x[1]) + '</strong><span>' + t(x[2]) + '</span><em>Explore' + ARROW + '</em></a>').join('') + '</div>');
